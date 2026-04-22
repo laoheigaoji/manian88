@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-gold-light: #fbd2a4;
+  --color-gold-main: #f7b733;
+  --color-gold-dark: #d4a34b;
+  --color-bg-gray: #f8f8f8;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-gray text-slate-800 font-sans;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.golden-gradient {
+  background: linear-gradient(135deg, #fbd2a4 0%, #f7b733 100%);
+}
+
+.dark-golden-gradient {
+  background: linear-gradient(180deg, #8b5e3c 0%, #4a2c16 100%);
+}
+
+.shadow-soft {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Hide scrollbar but keep functionality */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
